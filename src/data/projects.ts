@@ -69,6 +69,29 @@ export const projects: Project[] = [
     icon: "code",
     accent: "from-violet-500 to-fuchsia-500",
   },
+  {
+    slug: "uts",
+    href: "/uts",
+    title: "UTS",
+    subtitle: { id: "CRUD Data Dosen", en: "Lecturer Data CRUD" },
+    desc: {
+      id: "Aplikasi CRUD untuk UTS: menambah, mencari, mengubah, dan menghapus data dosen lengkap dengan NIDN, nama, email, dan foto. Data disimpan lewat API Route Next.js.",
+      en: "A CRUD app for the midterm exam: add, search, edit, and delete lecturer records with NIDN, name, email, and photo. Data is stored through Next.js Route Handlers.",
+    },
+    tags: ["Next.js", "TypeScript", "API Route"],
+    highlights: [
+      { id: "Tambah data dosen", en: "Create lecturer records" },
+      { id: "Pencarian nama, NIDN, email", en: "Search by name, NIDN, email" },
+      { id: "Ubah data & ganti foto", en: "Edit records and photos" },
+      { id: "Hapus dengan konfirmasi", en: "Delete with confirmation" },
+      { id: "Validasi form & duplikat", en: "Form and duplicate validation" },
+      { id: "Unggah foto (maks 2 MB)", en: "Photo upload (2 MB max)" },
+    ],
+    year: "2026",
+    status: "live",
+    icon: "sparkles",
+    accent: "from-cyan-500 to-violet-500",
+  },
 ];
 
 /** Proyek yang tampil besar di atas daftar. */

@@ -160,6 +160,42 @@ Aksen memakai palet bawaan Tailwind: `violet`, `fuchsia`, `cyan`.
 
 Ubah `DEFAULT_LOCALE` di `src/data/portfolio.ts` dan atribut `lang` di `src/app/layout.tsx`.
 
+## 🧪 Halaman UTS — CRUD Data Dosen
+
+Halaman **`/uts`** berisi aplikasi CRUD data dosen (NIDN, nama, email, foto).
+
+| Operasi | Endpoint |
+| --- | --- |
+| Daftar dosen | `GET /api/dosen` |
+| Tambah dosen | `POST /api/dosen` |
+| Detail dosen | `GET /api/dosen/:id` |
+| Ubah dosen | `PUT /api/dosen/:id` |
+| Hapus dosen | `DELETE /api/dosen/:id` |
+
+Penyimpanan:
+
+- Data → `data/dosen.json`
+- Foto → `public/uploads/dosen/` (maks 2 MB; JPG, PNG, WEBP, GIF)
+
+Berkas terkait:
+
+```
+src/
+├─ app/
+│  ├─ uts/page.tsx              # halaman /uts
+│  └─ api/dosen/                # route handler CRUD
+├─ components/uts/dosen-crud.tsx # tabel, form dialog, konfirmasi hapus
+└─ lib/
+   ├─ dosen.ts                  # tipe + validasi (aman untuk client)
+   ├─ dosen-form.ts             # pembacaan multipart/form-data
+   └─ dosen-store.ts            # baca/tulis JSON + simpan foto (server)
+```
+
+> **Catatan deploy:** penyimpanan berbasis file hanya cocok untuk server dengan
+> filesystem tulis (Laragon, VPS, Docker). Di Vercel filesystem bersifat
+> read-only, jadi data dan foto tidak akan tersimpan permanen — gunakan
+> database/storage eksternal bila ingin deploy ke sana.
+
 ## ⚡ Catatan performa
 
 - Renderer 3D dibatasi pada device pixel ratio maks **1.8** (mobile: **1.5**).

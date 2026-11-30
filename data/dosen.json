@@ -1,0 +1,29 @@
+[
+  {
+    "id": "6f1c2a94-1f4b-4f6e-9d3a-1b7c5e8a2d10",
+    "nidn": "0012345678",
+    "nama": "Dr. Budi Santoso, M.Kom.",
+    "email": "budi.santoso@kampus.ac.id",
+    "foto": null,
+    "createdAt": "2026-11-18T03:12:00.000Z",
+    "updatedAt": "2026-11-18T03:12:00.000Z"
+  },
+  {
+    "id": "9a2e5d31-7c6b-4a8f-b1d2-3e4f5a6b7c80",
+    "nidn": "0023456789",
+    "nama": "Rina Kusumawardani, S.Kom., M.T.",
+    "email": "rina.kusuma@kampus.ac.id",
+    "foto": null,
+    "createdAt": "2026-11-20T04:30:00.000Z",
+    "updatedAt": "2026-11-20T04:30:00.000Z"
+  },
+  {
+    "id": "c4d7e8f9-0a1b-4c2d-8e3f-4a5b6c7d8e90",
+    "nidn": "0034567890",
+    "nama": "Ahmad Fauzi, S.T., M.Cs.",
+    "email": "ahmad.fauzi@kampus.ac.id",
+    "foto": null,
+    "createdAt": "2026-11-24T06:05:00.000Z",
+    "updatedAt": "2026-11-24T06:05:00.000Z"
+  }
+]
